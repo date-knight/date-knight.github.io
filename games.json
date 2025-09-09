@@ -3,5 +3,45 @@
         "name": "Date Knight",
         "slug": "date-knight",
         "image": "/cache/data/image/game/date-knight/dateknightgame-m186x186.webp"
+    },
+    {
+        "name": "The Freak Circus",
+        "slug": "the-freak-circus",
+        "image": "/cache/data/image/game/the-freak-circus/the-freak-circus-m186x186.webp"
+    },
+    {
+        "name": "Death Loop",
+        "slug": "death-loop",
+        "image": "/cache/data/image/game/death-loop/death-loop-m186x186.webp"
+    },
+    {
+        "name": "Dating Killmulator",
+        "slug": "dating-killmulator",
+        "image": "/cache/data/image/game/dating-killmulator/dating-killmulator-1ejah-m186x186.webp"
+    },
+    {
+        "name": "How to Date an Entity",
+        "slug": "how-to-date-an-entity",
+        "image": "/cache/data/image/game/how-to-date-an-entity/how-to-date-an-entity-m186x186.webp"
+    },
+    {
+        "name": "Love Letters",
+        "slug": "love-letters",
+        "image": "/cache/data/image/game/love-letters/love-letters-m186x186.webp"
+    },
+    {
+        "name": "Pizza Tower Academy",
+        "slug": "pizza-tower-academy",
+        "image": "/cache/data/image/game/pizza-tower-academy/pizza-tower-academy-m186x186.webp"
+    },
+    {
+        "name": "Mana Knight",
+        "slug": "mana-knight",
+        "image": "/cache/data/image/game/mana-knight/mana-knight-m186x186.webp"
+    },
+    {
+        "name": "The Ratchelor: A Rat Dating Sim",
+        "slug": "the-ratchelor-a-rat-dating-sim",
+        "image": "/cache/data/image/game/the-ratchelor-a-rat-dating-sim/the-ratchelor-a-rat-dating-sim-m186x186.webp"
     }
 ]
